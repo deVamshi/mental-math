@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Vite build & cache
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Testing & coverage
+coverage/
+
+# Environment variables (keep secrets out of Git)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# npm logs & cache
+logs/
+*.log
+npm-debug.log*
+.npm
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Editor & IDE directories
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS-specific files
+.DS_Store
+Thumbs.db
